@@ -1,0 +1,36 @@
+# ============================================================
+#  ENDERIX SWORDS - cau hinh
+# ============================================================
+# Cach hoat dong:
+#   Nguoi co quyen (enderix.kiem.<loai>) cam kiem ban dau (vd: kiem netherite)
+#   vao de, doi ten dung bang "ten" ben duoi (co the go co mau hoac khong mau,
+#   khong phan biet hoa thuong / dau) thi kiem se doi thanh model 3D va co
+#   ten mau nhu da cai.
+#   Nguoi khong co quyen doi cung ten do thi chi duoc kiem thuong, khong model.
+#
+# Ma mau dung dau &  (vd: &6 = cam, &c = do, &e = vang, &b = xanh ngoc)
+#   &l = in dam, &o = in nghieng, &n = gach chan
+#   Ho tro ca mau hex: &#ff8800
+#
+# Moi muc: <loai kiem> -> ten (gom ma mau + ten kiem)
+# Hay sua dong "ten" thanh ten ban muon.
+
+# Neu true: nguoi choi KHONG co quyen enderix.mau thi ma mau (&x) bi xoa
+# khoi ten khi doi ten tren de. Chi admin moi doi ten co mau duoc.
+chan-mau-nguoi-choi: true
+
+kiem:
+  wooden:      # Kiem GO        - model mau CAM
+    ten: "&6&lKiếm Lửa Cam"
+  stone:       # Kiem DA        - model mau XAM
+    ten: "&7&lKiếm Đá Xám"
+  iron:        # Kiem SAT       - model mau TRANG
+    ten: "&f&lKiếm Bạch Ngân"
+  golden:      # Kiem VANG      - model mau VANG
+    ten: "&e&lKiếm Hoàng Kim"
+  copper:      # Kiem DONG      - model mau CAM DO
+    ten: "&6&lKiếm Đồng Đỏ"
+  diamond:     # Kiem KIM CUONG - model mau XANH
+    ten: "&b&lKiếm Băng Giá"
+  netherite:   # Kiem NETHERITE - model mau DO
+    ten: "&c&lKiếm Lửa"

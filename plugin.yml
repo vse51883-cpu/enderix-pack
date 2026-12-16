@@ -1,0 +1,45 @@
+name: EnderixSwords
+main: vn.enderix.swords.EnderixSwords
+version: 1.0.0
+api-version: '1.21'
+author: Enderix
+description: Kiem dac biet doi ten tren de de hien model 3D
+
+commands:
+  enderix:
+    description: Lenh quan ly kiem dac biet
+    usage: /enderix <give|list|reload>
+    aliases: [kiemvip]
+
+permissions:
+  enderix.admin:
+    description: Dung lenh /enderix
+    default: op
+  enderix.mau:
+    description: Duoc dung ma mau (&) khi doi ten tren de
+    default: op
+  enderix.kiem.*:
+    description: Doi ten ra tat ca kiem dac biet
+    default: op
+    children:
+      enderix.kiem.wooden: true
+      enderix.kiem.stone: true
+      enderix.kiem.iron: true
+      enderix.kiem.golden: true
+      enderix.kiem.copper: true
+      enderix.kiem.diamond: true
+      enderix.kiem.netherite: true
+  enderix.kiem.wooden:
+    default: false
+  enderix.kiem.stone:
+    default: false
+  enderix.kiem.iron:
+    default: false
+  enderix.kiem.golden:
+    default: false
+  enderix.kiem.copper:
+    default: false
+  enderix.kiem.diamond:
+    default: false
+  enderix.kiem.netherite:
+    default: false
